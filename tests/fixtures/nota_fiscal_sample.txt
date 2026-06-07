@@ -1,0 +1,32 @@
+NOTA FISCAL ELETRÔNICA - NF-e
+Número: 000123456
+Série: 001
+Data de Emissão: 05/06/2026
+Chave de Acesso: 3526 0212 3456 7800 0199 5500 1000 0123 4561 2345 6789 0
+
+EMITENTE
+Razão Social: Tech Solutions Ltda
+CNPJ: 12.345.678/0001-99
+IE: 123.456.789.012
+Endereço: Rua das Flores, 100 - São Paulo/SP - CEP 01310-100
+
+DESTINATÁRIO
+Nome: João Silva
+CPF: 123.456.789-00
+Endereço: Av. Paulista, 1000 - São Paulo/SP - CEP 01310-200
+
+PRODUTOS / SERVIÇOS
+1. Serviço de Consultoria em TI
+   Quantidade: 1 | Valor Unitário: R$ 2.500,00 | Total: R$ 2.500,00
+2. Licença de Software Anual
+   Quantidade: 1 | Valor Unitário: R$ 800,00 | Total: R$ 800,00
+
+TOTAIS
+Subtotal: R$ 3.300,00
+PIS: R$ 21,45
+COFINS: R$ 99,00
+ISS: R$ 165,00
+TOTAL DA NOTA: R$ 3.300,00
+
+FORMA DE PAGAMENTO: PIX
+INFORMAÇÕES COMPLEMENTARES: Prestação de serviços conforme contrato 2026/001

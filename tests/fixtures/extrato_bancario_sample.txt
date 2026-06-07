@@ -1,0 +1,25 @@
+BANCO DO BRASIL S.A.
+EXTRATO DE CONTA CORRENTE
+
+Agência: 1234-5
+Conta: 56.789-0
+Titular: João Silva
+CPF: 123.456.789-00
+Período: 01/05/2026 a 31/05/2026
+
+SALDO ANTERIOR: R$ 5.000,00
+
+LANÇAMENTOS
+Data       Histórico                           Valor        Saldo
+01/05/2026 Saldo Anterior                                   R$ 5.000,00
+05/05/2026 PIX Recebido - Empresa X            +R$ 8.500,00 R$ 13.500,00
+10/05/2026 Débito Automático - Energia         -R$ 180,00   R$ 13.320,00
+12/05/2026 TED Enviada - Tech Solutions Ltda   -R$ 3.300,00 R$ 10.020,00
+15/05/2026 Tarifa Bancária                     -R$ 22,50    R$ 9.997,50
+20/05/2026 PIX Recebido - Cliente B            +R$ 2.000,00 R$ 11.997,50
+28/05/2026 Boleto Pago - Aluguel               -R$ 3.500,00 R$ 8.497,50
+31/05/2026 IOF                                 -R$ 4,20     R$ 8.493,30
+
+SALDO FINAL: R$ 8.493,30
+
+Banco do Brasil - www.bb.com.br | SAC: 0800 729 0722

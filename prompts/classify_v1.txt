@@ -1,0 +1,22 @@
+Você é um classificador de documentos. Analise o documento abaixo e classifique-o.
+
+CATEGORIAS DISPONÍVEIS:
+{categories}
+
+DOCUMENTO:
+{document_text}
+
+Responda SOMENTE com um JSON válido no seguinte formato:
+{{
+  "category": "<categoria exata da lista acima>",
+  "confidence": <número entre 0.0 e 1.0>,
+  "extracted_fields": {{
+    "<campo relevante>": "<valor extraído>"
+  }}
+}}
+
+REGRAS:
+- Use exatamente uma das categorias listadas
+- Se não tiver certeza (confidence < 0.5), use "Outro"
+- extracted_fields deve conter os campos mais relevantes para a categoria identificada
+- Não inclua nenhum texto fora do JSON
